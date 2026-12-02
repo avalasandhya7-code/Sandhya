@@ -1,1 +1,2 @@
 Git tracks changes to files
+A commit is a saved snapshot
